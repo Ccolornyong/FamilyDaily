@@ -29,11 +29,13 @@ class Detail extends StatelessWidget {
           ]),
       body: SafeArea(
         child: Padding(
-            padding: EdgeInsets.symmetric(horizontal: 20),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Container(
+          padding: EdgeInsets.symmetric(horizontal: 20),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                  child: SingleChildScrollView(
+                child: Container(
                   width: double.infinity,
                   padding: const EdgeInsets.all(15),
                   decoration: BoxDecoration(
@@ -51,13 +53,38 @@ class Detail extends StatelessWidget {
                             'assets/test_mom.png',
                             width: 50,
                           ),
+                          Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text('엄마',
+                                  style: TextStyle(
+                                      fontSize: 15,
+                                      fontWeight: FontWeight.w600)),
+                              Text('2024.06.01  10:00',
+                                  style: TextStyle(fontSize: 12)),
+                            ],
+                          ),
+                        ],
+                      ),
+                      SizedBox(height: 10),
+                      ClipRRect(
+                        borderRadius: BorderRadius.circular(20),
+                        child: Image.asset('assets/test_image.jpg'),
+                      ),
+                      SizedBox(height: 10),
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text('오늘은 날씨가 정말 좋네\n우리 딸도 좋은 하루 보내길!'),
                         ],
                       ),
                     ],
                   ),
                 ),
-              ],
-            )),
+              )),
+            ],
+          ),
+        ),
       ),
     );
   }
