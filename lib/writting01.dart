@@ -1,7 +1,6 @@
 import 'package:familydaily/home01.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:dotted_border/dotted_border.dart';
-import 'package:flutter/services.dart';
 
 class Writting01 extends StatefulWidget {
   const Writting01({super.key});
@@ -23,7 +22,8 @@ class Writting01 extends StatefulWidget {
     ];
     final TextEditingController contentController = TextEditingController();
 
-    Widget build(BuildContext context) {
+    @override
+  Widget build(BuildContext context) {
       return Scaffold(
         backgroundColor: const Color(0xFFFDF9F3),
         appBar: AppBar(
@@ -66,7 +66,7 @@ class Writting01 extends StatefulWidget {
                   strokeWidth: 1,
                   dashPattern: const [6, 4],
 
-                  child: Container(
+                  child: SizedBox(
                     width: double.infinity,
                     height: 200,
 

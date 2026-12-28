@@ -1,0 +1,208 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1798460978389,
+  "projectRoot": "c:\\WorkSpace\\FamilyDaily",
+  "techStack": {
+    "languages": [],
+    "frameworks": [],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "assets",
+      "lib",
+      "test"
+    ],
+    "gitBranches": {
+      "defaultBranch": "master",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "android": {
+      "path": "android",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1798460978295,
+      "keyFiles": [
+        "build.gradle",
+        "gradle.properties",
+        "gradlew",
+        "gradlew.bat",
+        "local.properties"
+      ]
+    },
+    "assets": {
+      "path": "assets",
+      "purpose": "Static assets",
+      "fileCount": 6,
+      "lastAccessed": 1798460978296,
+      "keyFiles": [
+        "familyDailyLogo.png",
+        "familyDailyLogo02.png",
+        "mom_daily.jpg",
+        "test_dad.png",
+        "test_image.jpg"
+      ]
+    },
+    "build": {
+      "path": "build",
+      "purpose": "Build output",
+      "fileCount": 4,
+      "lastAccessed": 1798460978297,
+      "keyFiles": [
+        "0327a0dd09c0d43965513ed9e684e939.cache.dill.track.dill",
+        "6985078268b571c7de6f5d14d754a8e1.cache.dill.track.dill",
+        "85450edffd89c0d4619718dde3e0caee.cache.dill.track.dill"
+      ]
+    },
+    "ios": {
+      "path": "ios",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1798460978297,
+      "keyFiles": []
+    },
+    "lib": {
+      "path": "lib",
+      "purpose": "Library code",
+      "fileCount": 7,
+      "lastAccessed": 1798460978298,
+      "keyFiles": [
+        "bottom_sheets.dart",
+        "custom_bottom_nav.dart",
+        "detail.dart",
+        "home01.dart",
+        "login01.dart"
+      ]
+    },
+    "linux": {
+      "path": "linux",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1798460978300,
+      "keyFiles": [
+        "CMakeLists.txt",
+        "main.cc",
+        "my_application.cc",
+        "my_application.h"
+      ]
+    },
+    "macos": {
+      "path": "macos",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1798460978300,
+      "keyFiles": []
+    },
+    "test": {
+      "path": "test",
+      "purpose": "Test files",
+      "fileCount": 1,
+      "lastAccessed": 1798460978301,
+      "keyFiles": [
+        "widget_test.dart"
+      ]
+    },
+    "web": {
+      "path": "web",
+      "purpose": null,
+      "fileCount": 3,
+      "lastAccessed": 1798460978302,
+      "keyFiles": [
+        "favicon.png",
+        "index.html",
+        "manifest.json"
+      ]
+    },
+    "windows": {
+      "path": "windows",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1798460978302,
+      "keyFiles": [
+        "CMakeLists.txt"
+      ]
+    },
+    "android\\app": {
+      "path": "android\\app",
+      "purpose": "Application code",
+      "fileCount": 1,
+      "lastAccessed": 1798460978303,
+      "keyFiles": [
+        "build.gradle"
+      ]
+    },
+    "build\\app": {
+      "path": "build\\app",
+      "purpose": "Application code",
+      "fileCount": 1,
+      "lastAccessed": 1798460978305,
+      "keyFiles": [
+        "deeplink.json"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "lib/main.dart",
+      "accessCount": 2.9991004965940093,
+      "lastAccessed": 1797485618995,
+      "type": "file"
+    },
+    {
+      "path": "lib/login01.dart",
+      "accessCount": 1,
+      "lastAccessed": 1797485619781,
+      "type": "directory"
+    },
+    {
+      "path": "",
+      "accessCount": 1,
+      "lastAccessed": 1797485758240,
+      "type": "directory"
+    },
+    {
+      "path": "lib/detail.dart",
+      "accessCount": 6.307194682967635,
+      "lastAccessed": 1797579621667,
+      "type": "directory"
+    },
+    {
+      "path": "lib",
+      "accessCount": 1,
+      "lastAccessed": 1797579319928,
+      "type": "directory"
+    },
+    {
+      "path": "lib/custom_bottom_nav.dart",
+      "accessCount": 1,
+      "lastAccessed": 1797579621958,
+      "type": "file"
+    },
+    {
+      "path": "lib/bottom_sheets.dart",
+      "accessCount": 2.9923906524675887,
+      "lastAccessed": 1797580309334,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
