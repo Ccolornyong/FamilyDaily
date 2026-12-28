@@ -1,6 +1,6 @@
 import 'package:familydaily/custom_bottom_nav.dart';
 import 'package:familydaily/detail.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 class Home01 extends StatelessWidget {
   const Home01({super.key});
@@ -204,7 +204,7 @@ class Home01 extends StatelessWidget {
                                       ),
                                     ),],),
                                 SizedBox(height: 5,),
-                                Text('오늘 날씨가 정말 좋네☀️\n우리 딸고 좋은 하루 보내길!',
+                                Text('오늘 날씨가 정말 좋네☀️\n우리 딸 좋은 하루 보내길!',
                                   style: TextStyle(
                                     color: Colors.grey[700],
                                     fontWeight: FontWeight.w400,
